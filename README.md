@@ -1,5 +1,8 @@
 # Binary Companion website
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/binary-companion/website/badge)](https://scorecard.dev/viewer/?uri=github.com/binary-companion/website)
+[![OSPS Baseline](https://github.com/binary-companion/website/actions/workflows/osps-baseline.yml/badge.svg?branch=main)](https://github.com/binary-companion/website/actions/workflows/osps-baseline.yml)
+
 Source for <https://binarycompanion.com> (also <https://binary-companion.web.app>): a static single-page site
 for Binary Companion, LLC. No build step.
 
